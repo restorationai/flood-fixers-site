@@ -36,6 +36,19 @@ Flood Fixers is a licensed contractor operating under California state regulatio
 
 We coordinate with insurance carriers on your behalf only with your explicit authorization. We do not share your personal or claims information with any third party outside that coordination without your consent.
 
+## SMS / Text Messaging Terms
+
+Good Home Construction LLC runs the Flood Fixers customer care text program for customers and people who ask us to contact them about our services. By providing your mobile number and opting in (for example, by checking the text consent box on our contact or estimate form, or by asking us on a call to text you), you agree to these terms.
+
+- **Program:** Flood Fixers customer care texts about your request: confirmations, scheduling, appointment reminders, technician arrival times, job updates, and follow-up after the job. We do not send marketing texts to anyone who has not separately opted in to them.
+- **Message frequency:** Message frequency varies.
+- **Cost:** Msg and data rates may apply.
+- **Opting out and help:** Reply STOP to opt out, HELP for help. After STOP you will receive one final message confirming you have been unsubscribed, and no further texts will be sent unless you opt in again.
+- **Support:** call us at (855) 204-1124.
+- **Not a condition of purchase:** consent to receive text messages is not a condition of purchasing any goods or services from us.
+- **Carriers:** Carriers are not liable for delayed or undelivered messages.
+- **Privacy:** we never share or sell your mobile number or your text messaging opt-in data and consent with third parties or affiliates for marketing purposes. See our [Privacy Policy](/privacy/).
+
 ## Dispute Resolution
 
 If a dispute arises from a service engagement, we ask that you contact us directly first, most issues can be resolved quickly when we hear about them early. If a resolution cannot be reached informally, disputes will be handled under California law, with venue in San Diego County. We do not require binding arbitration as a condition of service.

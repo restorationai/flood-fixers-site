@@ -42,6 +42,14 @@ Project records, including contact details, damage documentation, photos, and in
 
 Analytics data is retained according to the default settings of our website platform and is not linked to identifiable individuals.
 
+## Text Messaging and Mobile Information
+
+Good Home Construction LLC sends text messages to people who give us their mobile number on our website forms or who ask us to contact them. We text you about your request: appointment scheduling and reminders, technician arrival times, job updates, and service follow-up after the job, such as a request to review our work.
+
+By providing your mobile number and opting in (for example, by checking the text consent box on our contact or estimate form, or by asking us on a call to text you), you agree to receive text messages from Good Home Construction LLC. Consent to receive texts is not a condition of any purchase. Message frequency varies. Msg and data rates may apply. Reply STOP to opt out, HELP for help, or call us at (855) 204-1124. Full texting terms are in our [Terms of Service](/terms/).
+
+Mobile phone numbers and text message opt-in data are never shared with or sold to third parties or affiliates for marketing purposes. Text messaging originator opt-in data and consent will not be shared with any third parties. Good Home Construction LLC collects your mobile number and your text opt-in consent (including when and how you gave it) only to send the messages you agreed to receive and to honor opt-out requests.
+
 ## Your Rights as a California Resident
 
 If you are a California resident, the California Consumer Privacy Act (CCPA) gives you the right to know what personal information we hold about you, request deletion of that information (subject to legal retention requirements), and opt out of the sale of your data, though we do not sell data, so that right is already honored by default.
