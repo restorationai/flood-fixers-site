@@ -79,14 +79,14 @@ export const brand = {
   // GBP rating fields — synced from the live Google Business Profile by
   // scripts/sync_brand_reviews.py; never hand-edited (real ratings only).
   gbpRatingValue: "5.0",
-  gbpReviewCount: "17",
+  gbpReviewCount: "18",
   gbpReviews: [
+    { author: "Christine", rating: 5, text: "These guys are seriously the best! They replaced our entire downstairs flooring after a flood and did an impeccable job. Highly recommend.", when: "November 2026" },
     { author: "Savanna", rating: 5, text: "One job that came up involved a floor where boards started flexing slightly near a doorway long before any staining showed up on the surface. The crew mentioned that kind of give underfoot usually means water had gotten under the subfloor weeks earlier and was already doing quiet damage. They…", when: "November 2026" },
     { author: "Stephen", rating: 5, text: "I was stressed about a leak in my rental in hidden meadows, and talking with Flood Fixers helped me understand what tenants versus landlords are actually responsible for they made time for all my questions and that really meant a lot!", when: "November 2026" },
     { author: "Zack", rating: 5, text: "I used to worry about asking something that seemed basic like whether a small drip under the sink could spread mold before I'd ever noticed, but now I feel confident I'd catch it early and know who to call.", when: "November 2026" },
     { author: "Faridah", rating: 5, text: "A flooring job came up while we were talking where water had been sitting under the planks for weeks before anyone caught it. By the time the crew got there, the edges along one wall were already lifting and the subfloor felt soft to touch. They mentioned that once boards start curling at the…", when: "November 2026" },
     { author: "Erik", rating: 5, text: "i'd like to leave a review based upon the exceptional work done in my home. Their services were completed on time, quality assurance after flooring was completed. Thank you", when: "May 2026" },
-    { author: "Ian", rating: 5, text: "Courteous and respectful crew with excellent attention to detail.", when: "May 2026" },
   ] as { author: string; rating: number; text: string; when: string }[],
   tagline: "24/7 restoration services in San Diego, CA.",
   ctaLabel: "24/7 Emergency Line",
